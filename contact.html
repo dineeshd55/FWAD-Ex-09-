@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact page — Saveetha Sports Day Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="preview-toolbar" aria-label="Prototype navigation">
+    <span class="preview-toolbar__title">Ex-09 · Contact page (390×844)</span>
+    <div class="preview-toolbar__nav">
+      <a class="nav-pill" href="index.html">All 4 Screens</a>
+      <a class="nav-pill" href="home.html">1. Home</a>
+      <a class="nav-pill" href="events.html">2. Events</a>
+      <a class="nav-pill" href="register.html">3. Registration</a>
+      <a class="nav-pill is-active" href="contact.html">4. Contact</a>
+      <button type="button" class="nav-pill" onclick="document.querySelector('.mobile-frame').classList.toggle('show-grid')">Toggle 4-Col Grid</button>
+    </div>
+  </nav>
+
+  <main class="mobile-frame mobile-frame--contact" aria-label="Contact page">
+    <div class="layout-grid-overlay" aria-hidden="true">
+      <div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div>
+    </div>
+
+    <div class="bg-artwork" aria-hidden="true">
+      <svg width="390" height="844" viewBox="0 0 390 844" fill="none">
+        <polygon points="-10,120 42,102 36,162" stroke="#86198F" stroke-width="7" fill="none" />
+        <polygon points="348,112 396,132 356,166" stroke="#06B6D4" stroke-width="5" fill="none" />
+        <polygon points="304,225 328,215 322,240" stroke="#EA580C" stroke-width="4" fill="none" />
+        <polygon points="352,280 396,264 388,314" stroke="#15803D" stroke-width="5" fill="none" />
+
+        <g transform="translate(0, 574)">
+          <path d="M0 165 Q195 110 390 170 V270 H0 Z" fill="#F97316" opacity="0.88" />
+          <path d="M0 190 Q195 135 390 195" stroke="#FDE047" stroke-width="2" opacity="0.7" />
+          <path d="M0 215 Q195 160 390 220" stroke="#FFFFFF" stroke-width="2" opacity="0.5" />
+          <circle cx="118" cy="36" r="10" fill="#D97706" />
+          <circle cx="96" cy="18" r="9" fill="#EA580C" />
+          <path d="M114 48 L98 28 L105 22 L122 44 L126 88 L138 142 L126 146 L116 96 L104 146 L94 142 L106 88 Z" fill="#22C55E" />
+          <circle cx="294" cy="72" r="11" fill="#92400E" />
+          <path d="M286 84 L314 96 L326 86 L332 94 L312 110 L294 128 L314 162 L302 168 L280 134 L258 164 L248 156 L272 122 L276 94 Z" fill="#FACC15" />
+          <path d="M280 100 L294 126 L272 126 Z" fill="#0F172A" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="contact-content">
+      <a href="home.html" class="college-banner" title="Return to Home page">
+        <div class="college-banner__left">
+          <svg width="34" height="34" viewBox="0 0 96 96" fill="none" aria-hidden="true">
+            <circle cx="48" cy="48" r="44" fill="#1D70B8" stroke="#0F4C81" stroke-width="4" />
+            <circle cx="48" cy="48" r="32" fill="#FFFFFF" />
+            <path d="M26 36 C36 28 45 30 48 36 C51 30 60 28 70 36 V60 C60 54 51 56 48 62 C45 56 36 54 26 60 Z" fill="#1D70B8" />
+            <circle cx="48" cy="47" r="7" fill="#F97316" />
+          </svg>
+          <div class="college-banner__text">
+            <div class="college-banner__top">
+              <span class="text-college-banner college-banner__name">SAVEETHA<br />ENGINEERING COLLEGE</span>
+              <span class="autonomous-pill text-badge-tiny">AUTONOMOUS</span>
+            </div>
+            <span class="college-banner__aff">Approved by AICTE | Affiliated to Anna University</span>
+          </div>
+        </div>
+        <div class="tnea-box">
+          <span class="text-badge-tiny">TNEA CODE</span>
+          <span class="text-tnea-num">1216</span>
+        </div>
+      </a>
+
+      <section class="thank-you-box">
+        <h1 class="text-thank-you">THANK YOU</h1>
+        <p class="text-body-msg">
+          We are all eagerly waiting for<br />
+          your participation in<br />
+          the sports events
+        </p>
+      </section>
+
+      <footer class="contact-footer">
+        <h2 class="text-section-bold contact-footer__title">Contact us</h2>
+        <span class="text-subtitle-small contact-footer__label">E-mail</span>
+        <span class="text-input-label contact-footer__value">saveethaengineeringcollege@gmail.com</span>
+        <span class="text-subtitle-small contact-footer__label">Phone</span>
+        <span class="text-input-label contact-footer__value">6369183394</span>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

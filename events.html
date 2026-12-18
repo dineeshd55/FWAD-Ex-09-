@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events page — Saveetha Sports Day Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="preview-toolbar" aria-label="Prototype navigation">
+    <span class="preview-toolbar__title">Ex-09 · Events page (390×844)</span>
+    <div class="preview-toolbar__nav">
+      <a class="nav-pill" href="index.html">All 4 Screens</a>
+      <a class="nav-pill" href="home.html">1. Home</a>
+      <a class="nav-pill is-active" href="events.html">2. Events</a>
+      <a class="nav-pill" href="register.html">3. Registration</a>
+      <a class="nav-pill" href="contact.html">4. Contact</a>
+      <button type="button" class="nav-pill" onclick="document.querySelector('.mobile-frame').classList.toggle('show-grid')">Toggle 4-Col Grid</button>
+    </div>
+  </nav>
+
+  <main class="mobile-frame mobile-frame--events" aria-label="Events page">
+    <div class="layout-grid-overlay" aria-hidden="true">
+      <div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div>
+    </div>
+
+    <div class="bg-artwork" aria-hidden="true">
+      <svg width="390" height="220" viewBox="0 0 390 220" fill="none">
+        <polygon points="0,0 140,0 85,115 0,95" fill="#38BDF8" opacity="0.45" />
+        <polygon points="140,0 270,0 190,105 85,115" fill="#60A5FA" opacity="0.4" />
+        <polygon points="270,0 390,0 390,120 190,105" fill="#818CF8" opacity="0.42" />
+        <polygon points="190,105 390,120 290,210" fill="#C084FC" opacity="0.32" />
+        <polygon points="0,95 85,115 45,195 0,180" fill="#7DD3FC" opacity="0.3" />
+        <path d="M10 15 L65 35 L35 85 Z M65 35 L110 20 L85 75 Z" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.45" />
+      </svg>
+    </div>
+
+    <section class="events-content">
+      <h1 class="text-section-bold events-heading">SPORTS DAY EVENTS</h1>
+
+      <div class="events-list" aria-label="Sports Events List">
+        <a href="register.html?event=CRICKET" class="event-row">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg>
+          <span class="text-event-item">CRICKET</span>
+        </a>
+        <a href="register.html?event=BADMINTON" class="event-row">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg>
+          <span class="text-event-item">BADMINTON</span>
+        </a>
+        <a href="register.html?event=VOLLEY%20BALL" class="event-row">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg>
+          <span class="text-event-item">VOLLEY BALL</span>
+        </a>
+        <a href="register.html?event=100%20MTS" class="event-row">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg>
+          <span class="text-event-item">100 MTS</span>
+        </a>
+        <a href="register.html?event=200MTS" class="event-row">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg>
+          <span class="text-event-item">200MTS</span>
+        </a>
+        <a href="register.html?event=400MTS" class="event-row">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg>
+          <span class="text-event-item">400MTS</span>
+        </a>
+        <a href="register.html?event=4*100%20RELAY" class="event-row">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg>
+          <span class="text-event-item">4*100 RELAY</span>
+        </a>
+      </div>
+
+      <a href="register.html" class="events-register-pill text-input-label">REGISTER FOR EVENTS →</a>
+    </section>
+
+    <footer class="events-bottom-art" aria-hidden="true">
+      <svg viewBox="0 0 390 205" fill="none">
+        <defs>
+          <linearGradient id="rainbowBasePage" x1="0" y1="0" x2="390" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#84CC16" />
+            <stop offset="0.3" stop-color="#FACC15" />
+            <stop offset="0.6" stop-color="#06B6D4" />
+            <stop offset="1" stop-color="#6366F1" />
+          </linearGradient>
+        </defs>
+        <rect x="0" y="176" width="390" height="29" fill="url(#rainbowBasePage)" />
+        <path d="M126 114 Q195 130 264 114" stroke="#F97316" stroke-width="5" stroke-linecap="round" opacity="0.85" />
+        <circle cx="88" cy="110" r="10" fill="#F97316" />
+        <path d="M84 122 L102 136 L98 176 L86 176 L88 148 L72 176 L62 174 L76 138 Z" fill="#F97316" />
+        <circle cx="195" cy="58" r="12" fill="#F59E0B" />
+        <path d="M188 72 L154 44 L147 51 L182 84 L182 122 L162 176 L174 178 L195 134 L216 178 L228 176 L208 122 L208 84 L244 51 L237 44 L202 72 Z" fill="#FB923C" />
+        <circle cx="305" cy="108" r="10" fill="#F59E0B" />
+        <path d="M300 120 L318 134 L314 176 L302 176 L304 148 L288 176 L278 174 L292 136 Z" fill="#FB923C" />
+      </svg>
+    </footer>
+  </main>
+</body>
+</html>

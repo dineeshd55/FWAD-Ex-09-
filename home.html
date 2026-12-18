@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home page — Saveetha Sports Day Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="preview-toolbar" aria-label="Prototype navigation">
+    <span class="preview-toolbar__title">Ex-09 · Home page (390×844)</span>
+    <div class="preview-toolbar__nav">
+      <a class="nav-pill" href="index.html">All 4 Screens</a>
+      <a class="nav-pill is-active" href="home.html">1. Home</a>
+      <a class="nav-pill" href="events.html">2. Events</a>
+      <a class="nav-pill" href="register.html">3. Registration</a>
+      <a class="nav-pill" href="contact.html">4. Contact</a>
+      <button type="button" class="nav-pill" onclick="document.querySelector('.mobile-frame').classList.toggle('show-grid')">Toggle 4-Col Grid</button>
+    </div>
+  </nav>
+
+  <main class="mobile-frame" aria-label="Home page">
+    <div class="layout-grid-overlay" aria-hidden="true">
+      <div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div>
+    </div>
+
+    <div class="bg-artwork" aria-hidden="true">
+      <svg width="130" height="130" viewBox="0 0 130 130" fill="none" style="position:absolute;top:62px;right:0;">
+        <circle cx="98" cy="24" r="10" fill="#0284C7" opacity="0.7" />
+        <circle cx="72" cy="40" r="5" fill="#0284C7" opacity="0.6" />
+        <circle cx="114" cy="54" r="7" fill="#0369A1" opacity="0.75" />
+        <circle cx="86" cy="70" r="4" fill="#0EA5E9" opacity="0.7" />
+        <circle cx="105" cy="88" r="6" fill="#0284C7" opacity="0.55" />
+        <path d="M62 18 L76 12 L72 26 Z" fill="#0284C7" opacity="0.6" />
+        <path d="M108 32 L126 24 L118 42 Z" fill="#0369A1" opacity="0.7" />
+      </svg>
+    </div>
+
+    <section class="home-content">
+      <header class="college-banner">
+        <div class="college-banner__left">
+          <svg width="34" height="34" viewBox="0 0 96 96" fill="none" aria-hidden="true">
+            <circle cx="48" cy="48" r="44" fill="#1D70B8" stroke="#0F4C81" stroke-width="4" />
+            <circle cx="48" cy="48" r="32" fill="#FFFFFF" />
+            <path d="M26 36 C36 28 45 30 48 36 C51 30 60 28 70 36 V60 C60 54 51 56 48 62 C45 56 36 54 26 60 Z" fill="#1D70B8" />
+            <circle cx="48" cy="47" r="7" fill="#F97316" />
+          </svg>
+          <div class="college-banner__text">
+            <div class="college-banner__top">
+              <span class="text-college-banner college-banner__name">SAVEETHA<br />ENGINEERING COLLEGE</span>
+              <span class="autonomous-pill text-badge-tiny">AUTONOMOUS</span>
+            </div>
+            <span class="college-banner__aff">Approved by AICTE | Affiliated to Anna University</span>
+          </div>
+        </div>
+        <div class="tnea-box">
+          <span class="text-badge-tiny">TNEA CODE</span>
+          <span class="text-tnea-num">1216</span>
+        </div>
+      </header>
+
+      <div class="crest-section">
+        <svg width="166" height="166" viewBox="0 0 180 180" fill="none" aria-label="Saveetha Engineering College Crest">
+          <circle cx="90" cy="90" r="80" fill="#1D82D2" stroke="#1D4ED8" stroke-width="6" stroke-dasharray="14 6" />
+          <circle cx="90" cy="90" r="69" fill="#1A75C4" stroke="#FFFFFF" stroke-width="2" />
+          <circle cx="90" cy="90" r="52" fill="#FFFFFF" />
+          <path d="M52 60 C66 48 84 52 90 66 C96 52 114 48 128 60 V106 C114 96 96 98 90 112 C84 98 66 96 52 106 Z" fill="#E0F2FE" stroke="#1D4ED8" stroke-width="2.5" />
+          <path d="M90 66 V112" stroke="#1D4ED8" stroke-width="2.5" />
+          <circle cx="71" cy="81" r="8" stroke="#1E40AF" stroke-width="1.8" />
+          <ellipse cx="71" cy="81" rx="12" ry="4" transform="rotate(35 71 81)" stroke="#1E40AF" stroke-width="1.4" />
+          <ellipse cx="71" cy="81" rx="12" ry="4" transform="rotate(-35 71 81)" stroke="#1E40AF" stroke-width="1.4" />
+          <path d="M106 72 L114 86 H102 L106 72 Z" fill="#1E40AF" />
+          <circle cx="90" cy="90" r="11" fill="#F97316" stroke="#FFFFFF" stroke-width="2" />
+        </svg>
+        <h1 class="text-section-bold">SPORTS DAY EVENTS</h1>
+      </div>
+
+      <div class="home-buttons">
+        <a href="events.html" class="btn-red">LOGIN</a>
+        <a href="register.html" class="btn-red">REGISTER</a>
+      </div>
+    </section>
+
+    <footer class="home-bottom-art">
+      <svg viewBox="0 0 390 225" fill="none" aria-hidden="true">
+        <path d="M0 110 L390 35" stroke="#E2B49A" stroke-width="2" opacity="0.5" />
+        <path d="M0 135 L390 60" stroke="#E2B49A" stroke-width="2" opacity="0.5" />
+        <path d="M0 160 L390 85" stroke="#E2B49A" stroke-width="2" opacity="0.5" />
+        <path d="M0 190 Q95 178 195 186 T390 182 V225 H0 Z" fill="#3B0D0C" />
+        <circle cx="62" cy="72" r="11" fill="#6D1D14" />
+        <path d="M56 84 L74 96 L92 86 L96 95 L73 108 L68 134 L82 186 L70 188 L56 142 L40 186 L29 183 L47 132 L48 100 L30 114 L24 106 Z" fill="#6D1D14" />
+        <circle cx="116" cy="134" r="10" fill="#7C2218" />
+        <path d="M126 142 L162 152 L195 174 L188 184 L152 164 L118 176 L92 186 L88 174 L118 158 Z" fill="#7C2218" />
+        <circle cx="240" cy="64" r="11" fill="#5A150E" />
+        <path d="M234 76 L254 90 L274 78 L279 87 L253 104 L244 134 L274 176 L263 184 L232 144 L212 184 L201 180 L224 132 L224 94 L202 108 L196 99 Z" fill="#5A150E" />
+        <circle cx="290" cy="176" r="9" fill="#5A150E" />
+        <circle cx="368" cy="108" r="9" fill="#7C2218" />
+        <path d="M362 118 L382 130 L388 184 L375 186 L366 150 L352 184 L342 182 L356 142 Z" fill="#7C2218" />
+      </svg>
+      <p class="home-tagline text-tagline">&ldquo;BORN TO WIN&rdquo;</p>
+    </footer>
+  </main>
+</body>
+</html>

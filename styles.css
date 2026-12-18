@@ -1,0 +1,601 @@
+/* ==========================================================================
+   Ex-09: Sports Day Event Registration — Anima-Compatible CSS
+   Matches Reference Screenshot + Figma Paint, Text & Effect Styles
+   ========================================================================== */
+
+:root {
+  /* Paint Styles */
+  --brand-button-red: #f50a0a;
+  --brand-heading-red: #dc2626;
+  --brand-college-blue: #1d4ed8;
+  --brand-college-navy: #1a3a7c;
+  --brand-reg-purple: #7e22ce;
+  --brand-contact-lime: #22c55e;
+  --accent-warm-gold: #fbbf24;
+
+  --neutral-white: #ffffff;
+  --neutral-black: #0f172a;
+  --neutral-text-muted: #64748b;
+
+  /* Screen Backgrounds */
+  --bg-home: linear-gradient(180deg, #bfe6fa 0%, #f8fcff 45%, #fdebe2 100%);
+  --bg-events: linear-gradient(180deg, #67c6f3 0%, #c7d2fe 35%, #f8fafc 72%, #e0f2fe 100%);
+  --bg-register: linear-gradient(135deg, #fad8e4 0%, #fbeae6 50%, #ddf0fa 100%);
+  --bg-contact: linear-gradient(180deg, #ddf1fb 0%, #f5fbff 55%, #e2f3fd 100%);
+
+  /* Effect Styles */
+  --elevation-button-shadow: 0 4px 6px rgba(0, 0, 0, 0.32);
+  --elevation-card-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+  --elevation-title-shadow: 0 2px 6px rgba(126, 34, 206, 0.25);
+
+  /* 4-Column Mobile Grid (390x844) */
+  --screen-width: 390px;
+  --screen-height: 844px;
+  --grid-margin: 20px;
+  --grid-gutter: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f1f5f9;
+  color: var(--neutral-black);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 16px 40px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Preview Toolbar */
+.preview-toolbar {
+  width: 100%;
+  max-width: 1740px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--neutral-white);
+  padding: 12px 18px;
+  border-radius: 14px;
+  box-shadow: var(--elevation-card-shadow);
+  margin-bottom: 22px;
+}
+
+.preview-toolbar__title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--brand-college-navy);
+}
+
+.preview-toolbar__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-pill {
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--neutral-text-muted);
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-pill:hover,
+.nav-pill.is-active {
+  background: var(--brand-college-navy);
+  color: var(--neutral-white);
+  border-color: var(--brand-college-navy);
+}
+
+/* 4-Screen Side-by-Side Board */
+.screens-board {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  width: 100%;
+  max-width: 1740px;
+}
+
+.screen-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.screen-caption {
+  font-size: 13px;
+  font-weight: 500;
+  color: #94a3b8;
+}
+
+/* Mobile Frame (390x844) with Smartphone Bezel */
+.mobile-frame {
+  position: relative;
+  width: var(--screen-width);
+  height: var(--screen-height);
+  border-radius: 36px;
+  border: 8px solid #09090b;
+  overflow: hidden;
+  background: var(--bg-home);
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.22);
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-frame--events {
+  background: var(--bg-events);
+}
+
+.mobile-frame--register {
+  background: var(--bg-register);
+}
+
+.mobile-frame--contact {
+  background: var(--bg-contact);
+}
+
+/* Optional 4-Column Layout Grid Overlay */
+.layout-grid-overlay {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  padding: 0 var(--grid-margin);
+  display: none;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--grid-gutter);
+  z-index: 30;
+}
+
+.show-grid .layout-grid-overlay {
+  display: grid;
+}
+
+.layout-grid-col {
+  background: rgba(220, 38, 38, 0.08);
+  height: 100%;
+}
+
+/* Background Artwork Layer */
+.bg-artwork {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* ==========================================================================
+   Typography (Matching Figma Text Styles)
+   ========================================================================== */
+.text-thank-you {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.text-section-bold {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.text-college-banner {
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 700;
+}
+
+.text-subtitle-small {
+  font-size: 10px;
+  line-height: 14px;
+  font-weight: 500;
+}
+
+.text-body-msg {
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 500;
+}
+
+.text-event-item {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+}
+
+.text-input-label {
+  font-size: 11px;
+  line-height: 15px;
+  font-weight: 500;
+}
+
+.text-badge-tiny {
+  font-size: 7.5px;
+  line-height: 10px;
+  font-weight: 700;
+}
+
+.text-tnea-num {
+  font-size: 16px;
+  line-height: 19px;
+  font-weight: 700;
+}
+
+.text-tagline {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+/* ==========================================================================
+   Shared Auto Layout Components
+   ========================================================================== */
+.college-banner {
+  width: 100%;
+  min-height: 62px;
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.college-banner__left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.college-banner__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.college-banner__top {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.college-banner__name {
+  color: var(--brand-college-blue);
+  text-align: left;
+}
+
+.autonomous-pill {
+  background: var(--brand-heading-red);
+  color: var(--neutral-white);
+  padding: 2px 5px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+.college-banner__aff {
+  color: var(--brand-college-blue);
+  font-size: 7.5px;
+  font-weight: 600;
+}
+
+.tnea-box {
+  background: var(--brand-college-navy);
+  color: var(--neutral-white);
+  border-radius: 4px;
+  padding: 5px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.btn-red {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 175px;
+  height: 46px;
+  border-radius: 4px;
+  border: none;
+  background: var(--brand-button-red);
+  color: #000000;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  box-shadow: var(--elevation-button-shadow);
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.btn-red:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.95);
+}
+
+.btn-red--sm {
+  width: 155px;
+  height: 42px;
+}
+
+/* ==========================================================================
+   Screen 1: Home page
+   ========================================================================== */
+.home-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  padding: 16px 12px 20px;
+}
+
+.crest-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.crest-section h1 {
+  color: var(--brand-college-blue);
+  text-align: center;
+}
+
+.home-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding-top: 10px;
+}
+
+.home-bottom-art {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  width: 100%;
+  height: 220px;
+}
+
+.home-bottom-art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.home-tagline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  text-align: center;
+  color: var(--brand-heading-red);
+}
+
+/* ==========================================================================
+   Screen 2: Events page
+   ========================================================================== */
+.events-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 110px 34px 20px;
+}
+
+.events-heading {
+  color: var(--brand-heading-red);
+  text-align: center;
+}
+
+.events-list {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.event-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: var(--brand-college-blue);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.event-row:hover {
+  background: rgba(255, 255, 255, 0.55);
+  transform: translateX(4px);
+}
+
+.events-register-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--brand-button-red);
+  color: var(--neutral-white);
+  padding: 8px 18px;
+  border-radius: 6px;
+  box-shadow: var(--elevation-button-shadow);
+  transition: transform 0.15s ease;
+}
+
+.events-register-pill:hover {
+  transform: translateY(-1px);
+}
+
+.events-bottom-art {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  width: 100%;
+  height: 205px;
+}
+
+.events-bottom-art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ==========================================================================
+   Screen 3: Event Registration
+   ========================================================================== */
+.reg-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 56px 26px 24px;
+}
+
+.reg-header {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.reg-header h1,
+.reg-header h2 {
+  color: var(--brand-reg-purple);
+  text-shadow: var(--elevation-title-shadow);
+}
+
+.reg-header p {
+  color: var(--neutral-text-muted);
+}
+
+.reg-form {
+  width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reg-input {
+  height: 34px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 3px;
+  background: var(--neutral-white);
+  box-shadow: var(--elevation-card-shadow);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--neutral-black);
+  outline: none;
+}
+
+.reg-input::placeholder {
+  color: var(--neutral-black);
+  opacity: 0.9;
+}
+
+.reg-input:focus {
+  box-shadow: 0 0 0 2px rgba(126, 34, 206, 0.35);
+}
+
+.reg-w-230 { width: 230px; }
+.reg-w-210 { width: 210px; }
+.reg-w-175 { width: 175px; }
+.reg-w-215 { width: 215px; }
+.reg-w-205 { width: 205px; }
+.reg-w-220 { width: 220px; }
+
+.reg-btn-wrap {
+  padding-top: 10px;
+  padding-left: 44px;
+}
+
+/* ==========================================================================
+   Screen 4: Contact page
+   ========================================================================== */
+.contact-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 12px 18px;
+}
+
+.thank-you-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding-bottom: 70px;
+}
+
+.thank-you-box h1,
+.thank-you-box h2 {
+  color: var(--neutral-black);
+}
+
+.thank-you-box p {
+  max-width: 280px;
+  color: var(--neutral-black);
+}
+
+.contact-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 3px;
+  padding: 10px 12px;
+}
+
+.contact-footer__title {
+  color: var(--brand-contact-lime);
+}
+
+.contact-footer__label {
+  color: var(--accent-warm-gold);
+}
+
+.contact-footer__value {
+  color: var(--neutral-white);
+  font-weight: 600;
+}

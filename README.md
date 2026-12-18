@@ -35,7 +35,11 @@ Select the specific frame while generating code using the Anima plugin.
 
 CODE:
 
+[Open the four-screen event registration app](index.html). The implementation includes separate home, events, registration, and contact pages, with shared styling in [styles.css](styles.css).
+
 OUTPUT:
+
+![Four-screen sports day event registration app output](output.png)
 
 RESULT:
 

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ex-09 Sports Day Event Registration — All 4 Screens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="preview-toolbar" aria-label="Canvas controls">
+    <span class="preview-toolbar__title">Ex-09 · Saveetha Engineering College Sports Day (4-Screen Flow)</span>
+    <div class="preview-toolbar__nav">
+      <a class="nav-pill is-active" href="index.html">All 4 Screens</a>
+      <a class="nav-pill" href="home.html">1. Home</a>
+      <a class="nav-pill" href="events.html">2. Events</a>
+      <a class="nav-pill" href="register.html">3. Registration</a>
+      <a class="nav-pill" href="contact.html">4. Contact</a>
+      <button type="button" class="nav-pill" id="grid-toggle">Show 4-Column Grids</button>
+    </div>
+  </nav>
+
+  <section class="screens-board" aria-label="All 4 mobile screens side by side">
+    <!-- 1. Home page -->
+    <div class="screen-wrapper">
+      <span class="screen-caption">Home page</span>
+      <article class="mobile-frame">
+        <div class="layout-grid-overlay" aria-hidden="true">
+          <div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div>
+        </div>
+        <div class="bg-artwork" aria-hidden="true">
+          <svg width="130" height="130" viewBox="0 0 130 130" fill="none" style="position:absolute;top:62px;right:0;">
+            <circle cx="98" cy="24" r="10" fill="#0284C7" opacity="0.7" />
+            <circle cx="72" cy="40" r="5" fill="#0284C7" opacity="0.6" />
+            <circle cx="114" cy="54" r="7" fill="#0369A1" opacity="0.75" />
+            <circle cx="86" cy="70" r="4" fill="#0EA5E9" opacity="0.7" />
+            <circle cx="105" cy="88" r="6" fill="#0284C7" opacity="0.55" />
+          </svg>
+        </div>
+        <div class="home-content">
+          <header class="college-banner">
+            <div class="college-banner__left">
+              <svg width="34" height="34" viewBox="0 0 96 96" fill="none"><circle cx="48" cy="48" r="44" fill="#1D70B8" stroke="#0F4C81" stroke-width="4" /><circle cx="48" cy="48" r="32" fill="#FFFFFF" /><path d="M26 36 C36 28 45 30 48 36 C51 30 60 28 70 36 V60 C60 54 51 56 48 62 C45 56 36 54 26 60 Z" fill="#1D70B8" /><circle cx="48" cy="47" r="7" fill="#F97316" /></svg>
+              <div class="college-banner__text">
+                <div class="college-banner__top">
+                  <span class="text-college-banner college-banner__name">SAVEETHA<br />ENGINEERING COLLEGE</span>
+                  <span class="autonomous-pill text-badge-tiny">AUTONOMOUS</span>
+                </div>
+                <span class="college-banner__aff">Approved by AICTE | Affiliated to Anna University</span>
+              </div>
+            </div>
+            <div class="tnea-box"><span class="text-badge-tiny">TNEA CODE</span><span class="text-tnea-num">1216</span></div>
+          </header>
+          <div class="crest-section">
+            <svg width="166" height="166" viewBox="0 0 180 180" fill="none">
+              <circle cx="90" cy="90" r="80" fill="#1D82D2" stroke="#1D4ED8" stroke-width="6" stroke-dasharray="14 6" />
+              <circle cx="90" cy="90" r="69" fill="#1A75C4" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="90" cy="90" r="52" fill="#FFFFFF" />
+              <path d="M52 60 C66 48 84 52 90 66 C96 52 114 48 128 60 V106 C114 96 96 98 90 112 C84 98 66 96 52 106 Z" fill="#E0F2FE" stroke="#1D4ED8" stroke-width="2.5" />
+              <path d="M90 66 V112" stroke="#1D4ED8" stroke-width="2.5" />
+              <circle cx="71" cy="81" r="8" stroke="#1E40AF" stroke-width="1.8" />
+              <ellipse cx="71" cy="81" rx="12" ry="4" transform="rotate(35 71 81)" stroke="#1E40AF" stroke-width="1.4" />
+              <ellipse cx="71" cy="81" rx="12" ry="4" transform="rotate(-35 71 81)" stroke="#1E40AF" stroke-width="1.4" />
+              <path d="M106 72 L114 86 H102 L106 72 Z" fill="#1E40AF" />
+              <circle cx="90" cy="90" r="11" fill="#F97316" stroke="#FFFFFF" stroke-width="2" />
+            </svg>
+            <h1 class="text-section-bold">SPORTS DAY EVENTS</h1>
+          </div>
+          <div class="home-buttons">
+            <a href="events.html" class="btn-red">LOGIN</a>
+            <a href="register.html" class="btn-red">REGISTER</a>
+          </div>
+        </div>
+        <footer class="home-bottom-art">
+          <svg viewBox="0 0 390 225" fill="none">
+            <path d="M0 110 L390 35" stroke="#E2B49A" stroke-width="2" opacity="0.5" />
+            <path d="M0 135 L390 60" stroke="#E2B49A" stroke-width="2" opacity="0.5" />
+            <path d="M0 190 Q95 178 195 186 T390 182 V225 H0 Z" fill="#3B0D0C" />
+            <circle cx="62" cy="72" r="11" fill="#6D1D14" />
+            <path d="M56 84 L74 96 L92 86 L96 95 L73 108 L68 134 L82 186 L70 188 L56 142 L40 186 L29 183 L47 132 L48 100 L30 114 L24 106 Z" fill="#6D1D14" />
+            <circle cx="116" cy="134" r="10" fill="#7C2218" />
+            <path d="M126 142 L162 152 L195 174 L188 184 L152 164 L118 176 L92 186 L88 174 L118 158 Z" fill="#7C2218" />
+            <circle cx="240" cy="64" r="11" fill="#5A150E" />
+            <path d="M234 76 L254 90 L274 78 L279 87 L253 104 L244 134 L274 176 L263 184 L232 144 L212 184 L201 180 L224 132 L224 94 L202 108 L196 99 Z" fill="#5A150E" />
+            <circle cx="290" cy="176" r="9" fill="#5A150E" />
+          </svg>
+          <p class="home-tagline text-tagline">&ldquo;BORN TO WIN&rdquo;</p>
+        </footer>
+      </article>
+    </div>
+
+    <!-- 2. Events page -->
+    <div class="screen-wrapper">
+      <span class="screen-caption">Events page</span>
+      <article class="mobile-frame mobile-frame--events">
+        <div class="layout-grid-overlay" aria-hidden="true">
+          <div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div>
+        </div>
+        <div class="bg-artwork" aria-hidden="true">
+          <svg width="390" height="220" viewBox="0 0 390 220" fill="none">
+            <polygon points="0,0 140,0 85,115 0,95" fill="#38BDF8" opacity="0.45" />
+            <polygon points="140,0 270,0 190,105 85,115" fill="#60A5FA" opacity="0.4" />
+            <polygon points="270,0 390,0 390,120 190,105" fill="#818CF8" opacity="0.42" />
+            <polygon points="190,105 390,120 290,210" fill="#C084FC" opacity="0.32" />
+          </svg>
+        </div>
+        <div class="events-content">
+          <h2 class="text-section-bold events-heading">SPORTS DAY EVENTS</h2>
+          <div class="events-list">
+            <a href="register.html?event=CRICKET" class="event-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg><span class="text-event-item">CRICKET</span></a>
+            <a href="register.html?event=BADMINTON" class="event-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg><span class="text-event-item">BADMINTON</span></a>
+            <a href="register.html?event=VOLLEY%20BALL" class="event-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg><span class="text-event-item">VOLLEY BALL</span></a>
+            <a href="register.html?event=100%20MTS" class="event-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg><span class="text-event-item">100 MTS</span></a>
+            <a href="register.html?event=200MTS" class="event-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg><span class="text-event-item">200MTS</span></a>
+            <a href="register.html?event=400MTS" class="event-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg><span class="text-event-item">400MTS</span></a>
+            <a href="register.html?event=4*100%20RELAY" class="event-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2.5 L14.9 8.4 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.4 L12 2.5 Z" fill="#111827"/></svg><span class="text-event-item">4*100 RELAY</span></a>
+          </div>
+          <a href="register.html" class="events-register-pill text-input-label">REGISTER FOR EVENTS →</a>
+        </div>
+        <footer class="events-bottom-art">
+          <svg viewBox="0 0 390 205" fill="none">
+            <rect x="0" y="176" width="390" height="29" fill="#06B6D4" />
+            <path d="M126 114 Q195 130 264 114" stroke="#F97316" stroke-width="5" stroke-linecap="round" />
+            <circle cx="88" cy="110" r="10" fill="#F97316" />
+            <path d="M84 122 L102 136 L98 176 L86 176 L88 148 L72 176 L62 174 L76 138 Z" fill="#F97316" />
+            <circle cx="195" cy="58" r="12" fill="#F59E0B" />
+            <path d="M188 72 L154 44 L147 51 L182 84 L182 122 L162 176 L174 178 L195 134 L216 178 L228 176 L208 122 L208 84 L244 51 L237 44 L202 72 Z" fill="#FB923C" />
+            <circle cx="305" cy="108" r="10" fill="#F59E0B" />
+            <path d="M300 120 L318 134 L314 176 L302 176 L304 148 L288 176 L278 174 L292 136 Z" fill="#FB923C" />
+          </svg>
+        </footer>
+      </article>
+    </div>
+
+    <!-- 3. Event Registration -->
+    <div class="screen-wrapper">
+      <span class="screen-caption">Event Registration</span>
+      <article class="mobile-frame mobile-frame--register">
+        <div class="layout-grid-overlay" aria-hidden="true">
+          <div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div>
+        </div>
+        <div class="bg-artwork" aria-hidden="true">
+          <svg width="260" height="390" viewBox="0 0 260 390" fill="none" style="position:absolute;top:225px;right:0;">
+            <ellipse cx="196" cy="118" rx="28" ry="38" transform="rotate(-24 196 118)" stroke="#334155" stroke-width="3.5" fill="#FFFFFF" fill-opacity="0.25" />
+            <path d="M210 152 L226 198" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M114 48 L138 38 L142 64 L120 66 Z" fill="#1E293B" />
+            <circle cx="136" cy="68" r="7" fill="#334155" />
+            <circle cx="164" cy="184" r="19" fill="#000000" />
+            <path d="M152 204 L112 218 L72 190 L64 199 L108 234 L138 236 L132 292 L82 356 L96 368 L148 312 L182 368 L198 360 L170 292 L182 238 L224 216 L216 202 L176 218 Z" fill="#000000" />
+          </svg>
+          <svg width="390" height="170" viewBox="0 0 390 170" fill="none" style="position:absolute;bottom:0;left:0;">
+            <circle cx="96" cy="48" r="13" fill="#000000" />
+            <path d="M90 62 L114 78 L136 68 L140 77 L112 92 L98 112 L124 146 L112 152 L84 120 L58 148 L48 140 L76 106 L80 74 L56 88 L50 79 Z" fill="#000000" />
+            <path d="M0 135 Q70 112 140 136 T280 128 T390 132 V170 H0 Z" fill="#000000" />
+            <polygon points="0,152 145,152 95,170 0,170" fill="#22C55E" />
+            <polygon points="145,152 275,152 225,170 95,170" fill="#FACC15" />
+            <polygon points="275,152 390,152 390,170 225,170" fill="#3B82F6" />
+          </svg>
+        </div>
+        <div class="reg-content">
+          <header class="reg-header">
+            <h2 class="text-section-bold">EVENT REGISTRATION FORM</h2>
+            <p class="text-subtitle-small">Fill the details</p>
+          </header>
+          <form class="reg-form" action="contact.html" method="get">
+            <input class="reg-input reg-w-230" type="text" placeholder="Full Name" aria-label="Full Name" />
+            <input class="reg-input reg-w-210" type="text" placeholder="Gender" aria-label="Gender" />
+            <input class="reg-input reg-w-175" type="number" placeholder="Age" aria-label="Age" />
+            <input class="reg-input reg-w-215" type="text" placeholder="Register Number" aria-label="Register Number" />
+            <input class="reg-input reg-w-215" type="text" placeholder="Department" aria-label="Department" />
+            <input class="reg-input reg-w-205" type="tel" placeholder="Mobile Number" aria-label="Mobile Number" />
+            <input class="reg-input reg-w-205" type="email" placeholder="Email ID" aria-label="Email ID" />
+            <input class="reg-input reg-w-220" type="text" placeholder="Events To Register" aria-label="Events To Register" />
+            <div class="reg-btn-wrap">
+              <a href="contact.html" class="btn-red btn-red--sm">REGISTER</a>
+            </div>
+          </form>
+        </div>
+      </article>
+    </div>
+
+    <!-- 4. Contact page -->
+    <div class="screen-wrapper">
+      <span class="screen-caption">Contact page</span>
+      <article class="mobile-frame mobile-frame--contact">
+        <div class="layout-grid-overlay" aria-hidden="true">
+          <div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div>
+        </div>
+        <div class="bg-artwork" aria-hidden="true">
+          <svg width="390" height="844" viewBox="0 0 390 844" fill="none">
+            <polygon points="-10,120 42,102 36,162" stroke="#86198F" stroke-width="7" fill="none" />
+            <polygon points="348,112 396,132 356,166" stroke="#06B6D4" stroke-width="5" fill="none" />
+            <polygon points="304,225 328,215 322,240" stroke="#EA580C" stroke-width="4" fill="none" />
+            <polygon points="352,280 396,264 388,314" stroke="#15803D" stroke-width="5" fill="none" />
+            <g transform="translate(0, 574)">
+              <path d="M0 165 Q195 110 390 170 V270 H0 Z" fill="#F97316" opacity="0.88" />
+              <path d="M0 190 Q195 135 390 195" stroke="#FDE047" stroke-width="2" opacity="0.7" />
+              <circle cx="118" cy="36" r="10" fill="#D97706" />
+              <circle cx="96" cy="18" r="9" fill="#EA580C" />
+              <path d="M114 48 L98 28 L105 22 L122 44 L126 88 L138 142 L126 146 L116 96 L104 146 L94 142 L106 88 Z" fill="#22C55E" />
+              <circle cx="294" cy="72" r="11" fill="#92400E" />
+              <path d="M286 84 L314 96 L326 86 L332 94 L312 110 L294 128 L314 162 L302 168 L280 134 L258 164 L248 156 L272 122 L276 94 Z" fill="#FACC15" />
+            </g>
+          </svg>
+        </div>
+        <div class="contact-content">
+          <a href="home.html" class="college-banner" title="Return to Home page">
+            <div class="college-banner__left">
+              <svg width="34" height="34" viewBox="0 0 96 96" fill="none"><circle cx="48" cy="48" r="44" fill="#1D70B8" stroke="#0F4C81" stroke-width="4" /><circle cx="48" cy="48" r="32" fill="#FFFFFF" /><path d="M26 36 C36 28 45 30 48 36 C51 30 60 28 70 36 V60 C60 54 51 56 48 62 C45 56 36 54 26 60 Z" fill="#1D70B8" /><circle cx="48" cy="47" r="7" fill="#F97316" /></svg>
+              <div class="college-banner__text">
+                <div class="college-banner__top">
+                  <span class="text-college-banner college-banner__name">SAVEETHA<br />ENGINEERING COLLEGE</span>
+                  <span class="autonomous-pill text-badge-tiny">AUTONOMOUS</span>
+                </div>
+                <span class="college-banner__aff">Approved by AICTE | Affiliated to Anna University</span>
+              </div>
+            </div>
+            <div class="tnea-box"><span class="text-badge-tiny">TNEA CODE</span><span class="text-tnea-num">1216</span></div>
+          </a>
+          <section class="thank-you-box">
+            <h2 class="text-thank-you">THANK YOU</h2>
+            <p class="text-body-msg">
+              We are all eagerly waiting for<br />
+              your participation in<br />
+              the sports events
+            </p>
+          </section>
+          <footer class="contact-footer">
+            <h3 class="text-section-bold contact-footer__title">Contact us</h3>
+            <span class="text-subtitle-small contact-footer__label">E-mail</span>
+            <span class="text-input-label contact-footer__value">saveethaengineeringcollege@gmail.com</span>
+            <span class="text-subtitle-small contact-footer__label">Phone</span>
+            <span class="text-input-label contact-footer__value">6369183394</span>
+          </footer>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <script>
+    const gridBtn = document.getElementById("grid-toggle");
+    gridBtn.addEventListener("click", () => {
+      const frames = document.querySelectorAll(".mobile-frame");
+      const active = gridBtn.classList.toggle("is-active");
+      frames.forEach((f) => f.classList.toggle("show-grid", active));
+      gridBtn.textContent = active ? "Hide 4-Column Grids" : "Show 4-Column Grids";
+    });
+  </script>
+</body>
+</html>

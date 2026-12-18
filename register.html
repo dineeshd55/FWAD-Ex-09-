@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Registration — Saveetha Sports Day Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="preview-toolbar" aria-label="Prototype navigation">
+    <span class="preview-toolbar__title">Ex-09 · Event Registration (390×844)</span>
+    <div class="preview-toolbar__nav">
+      <a class="nav-pill" href="index.html">All 4 Screens</a>
+      <a class="nav-pill" href="home.html">1. Home</a>
+      <a class="nav-pill" href="events.html">2. Events</a>
+      <a class="nav-pill is-active" href="register.html">3. Registration</a>
+      <a class="nav-pill" href="contact.html">4. Contact</a>
+      <button type="button" class="nav-pill" onclick="document.querySelector('.mobile-frame').classList.toggle('show-grid')">Toggle 4-Col Grid</button>
+    </div>
+  </nav>
+
+  <main class="mobile-frame mobile-frame--register" aria-label="Event Registration">
+    <div class="layout-grid-overlay" aria-hidden="true">
+      <div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div><div class="layout-grid-col"></div>
+    </div>
+
+    <div class="bg-artwork" aria-hidden="true">
+      <svg width="260" height="390" viewBox="0 0 260 390" fill="none" style="position:absolute;top:225px;right:0;">
+        <ellipse cx="196" cy="118" rx="28" ry="38" transform="rotate(-24 196 118)" stroke="#334155" stroke-width="3.5" fill="#FFFFFF" fill-opacity="0.25" />
+        <path d="M174 102 L218 126 M170 116 L214 140 M184 86 L208 148 M198 84 L194 150" stroke="#475569" stroke-width="1" opacity="0.6" />
+        <path d="M210 152 L226 198" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round" />
+        <path d="M114 48 L138 38 L142 64 L120 66 Z" fill="#1E293B" />
+        <circle cx="136" cy="68" r="7" fill="#334155" />
+        <circle cx="164" cy="184" r="19" fill="#000000" />
+        <path d="M152 204 L112 218 L72 190 L64 199 L108 234 L138 236 L132 292 L82 356 L96 368 L148 312 L182 368 L198 360 L170 292 L182 238 L224 216 L216 202 L176 218 Z" fill="#000000" />
+      </svg>
+
+      <svg width="390" height="170" viewBox="0 0 390 170" fill="none" style="position:absolute;bottom:0;left:0;">
+        <circle cx="96" cy="48" r="13" fill="#000000" />
+        <path d="M90 62 L114 78 L136 68 L140 77 L112 92 L98 112 L124 146 L112 152 L84 120 L58 148 L48 140 L76 106 L80 74 L56 88 L50 79 Z" fill="#000000" />
+        <path d="M0 135 Q70 112 140 136 T280 128 T390 132 V170 H0 Z" fill="#000000" />
+        <polygon points="0,152 145,152 95,170 0,170" fill="#22C55E" />
+        <polygon points="145,152 275,152 225,170 95,170" fill="#FACC15" />
+        <polygon points="275,152 390,152 390,170 225,170" fill="#3B82F6" />
+      </svg>
+    </div>
+
+    <div class="reg-content">
+      <header class="reg-header">
+        <h1 class="text-section-bold">EVENT REGISTRATION FORM</h1>
+        <p class="text-subtitle-small">Fill the details</p>
+      </header>
+
+      <form class="reg-form" action="contact.html" method="get">
+        <input class="reg-input reg-w-230" id="full-name" name="fullName" type="text" placeholder="Full Name" aria-label="Full Name" required />
+        <input class="reg-input reg-w-210" id="gender" name="gender" type="text" placeholder="Gender" aria-label="Gender" required />
+        <input class="reg-input reg-w-175" id="age" name="age" type="number" min="16" max="35" placeholder="Age" aria-label="Age" required />
+        <input class="reg-input reg-w-215" id="reg-number" name="registerNumber" type="text" placeholder="Register Number" aria-label="Register Number" required />
+        <input class="reg-input reg-w-215" id="department" name="department" type="text" placeholder="Department" aria-label="Department" required />
+        <input class="reg-input reg-w-205" id="mobile" name="mobileNumber" type="tel" placeholder="Mobile Number" aria-label="Mobile Number" required />
+        <input class="reg-input reg-w-205" id="email" name="emailId" type="email" placeholder="Email ID" aria-label="Email ID" required />
+        <input class="reg-input reg-w-220" id="events" name="eventsToRegister" type="text" placeholder="Events To Register" aria-label="Events To Register" required />
+
+        <div class="reg-btn-wrap">
+          <button type="submit" class="btn-red btn-red--sm">REGISTER</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const chosenEvent = params.get("event");
+    if (chosenEvent) {
+      document.getElementById("events").value = chosenEvent;
+    }
+  </script>
+</body>
+</html>
